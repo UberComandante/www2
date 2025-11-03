@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List page</title>
+    <link rel="stylesheet" href="/main.css">
+</head>
+<body>
+    <header>
+        <%- include('blocks/h1-header') -%>
+        <form method="post" action="/checker">
+            <input type="text" name="pole" placeholder="Введите инфу">
+            <button type="submit">Отправить</button>
+        </form>
+    </header>
+
+    <ul>
+        <li><%= username %></li>
+        <li><%= id %></li>
+    </ul>
+
+    <% if(username.toLowerCase() == 'billy') { %>
+        <ol>
+            <% massive.forEach((el) => { %>
+                <li><%= el %></li>
+            <% }) %>
+        </ol>
+    <% } %>
+</body>
+</html>
